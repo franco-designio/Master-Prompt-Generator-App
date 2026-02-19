@@ -1,0 +1,5 @@
+{
+  "name": "Master Prompt Generator",
+  "description": "An application that transforms your text into a high-quality master prompt. It refines and structures your content to create an optimized, professional prompt and generates creative suggestions based on your original idea. Features light/dark mode and English/Spanish language options.",
+  "requestFramePermissions": []
+}
